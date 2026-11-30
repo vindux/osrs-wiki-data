@@ -28470,6 +28470,33 @@
     "is_members_only": true
   },
   {
+    "item_name": "Graceful hood (Fremennik)",
+    "item_name_variant": "Graceful hood (Fremennik)#Worn",
+    "item_id": [
+      "35041"
+    ],
+    "equipment_slot": "head",
+    "stab_attack_bonus": 0,
+    "slash_attack_bonus": 0,
+    "crush_attack_bonus": 0,
+    "range_attack_bonus": 0,
+    "magic_attack_bonus": 0,
+    "stab_defence_bonus": 0,
+    "slash_defence_bonus": 0,
+    "crush_defence_bonus": 0,
+    "range_defence_bonus": 0,
+    "magic_defence_bonus": 0,
+    "strength_bonus": 0,
+    "ranged_strength_bonus": 0,
+    "magic_damage_bonus": 0,
+    "prayer_bonus": 0,
+    "weight": -3,
+    "value": 35,
+    "high_alchemy_value": 21,
+    "buy_limit": 0,
+    "is_members_only": true
+  },
+  {
     "item_name": "Crossbow",
     "item_name_variant": "Crossbow",
     "item_id": [
@@ -46702,7 +46729,7 @@
     "weight": 0.001,
     "value": 30000,
     "high_alchemy_value": 18000,
-    "buy_limit": 0,
+    "buy_limit": 250,
     "is_members_only": true
   },
   {
@@ -55011,6 +55038,36 @@
     "high_alchemy_value": 18,
     "buy_limit": 0,
     "is_members_only": true
+  },
+  {
+    "item_name": "Dragon shortsword (Last Man Standing)",
+    "item_name_variant": "Dragon shortsword (Last Man Standing)",
+    "item_id": [
+      "21206"
+    ],
+    "equipment_slot": "weapon",
+    "stab_attack_bonus": 65,
+    "slash_attack_bonus": 55,
+    "crush_attack_bonus": -2,
+    "range_attack_bonus": 0,
+    "magic_attack_bonus": 0,
+    "stab_defence_bonus": 0,
+    "slash_defence_bonus": 2,
+    "crush_defence_bonus": 1,
+    "range_defence_bonus": 0,
+    "magic_defence_bonus": 0,
+    "strength_bonus": 63,
+    "ranged_strength_bonus": 0,
+    "magic_damage_bonus": 0,
+    "prayer_bonus": 0,
+    "weapon_attack_speed": 4,
+    "weapon_attack_range": "1",
+    "combat_style": "Stab Sword",
+    "weight": 1.814,
+    "value": 30,
+    "high_alchemy_value": 0,
+    "buy_limit": 0,
+    "is_members_only": false
   },
   {
     "item_name": "Bronze defender",
@@ -78450,6 +78507,33 @@
     "is_members_only": false
   },
   {
+    "item_name": "Graceful boots (Fremennik)",
+    "item_name_variant": "Graceful boots (Fremennik)#Worn",
+    "item_id": [
+      "35056"
+    ],
+    "equipment_slot": "feet",
+    "stab_attack_bonus": 0,
+    "slash_attack_bonus": 0,
+    "crush_attack_bonus": 0,
+    "range_attack_bonus": 0,
+    "magic_attack_bonus": 0,
+    "stab_defence_bonus": 0,
+    "slash_defence_bonus": 0,
+    "crush_defence_bonus": 0,
+    "range_defence_bonus": 0,
+    "magic_defence_bonus": 0,
+    "strength_bonus": 0,
+    "ranged_strength_bonus": 0,
+    "magic_damage_bonus": 0,
+    "prayer_bonus": 0,
+    "weight": -4,
+    "value": 40,
+    "high_alchemy_value": 24,
+    "buy_limit": 0,
+    "is_members_only": true
+  },
+  {
     "item_name": "Bronze platebody",
     "item_name_variant": "Bronze platebody",
     "item_id": [
@@ -95452,6 +95536,33 @@
     "is_members_only": false
   },
   {
+    "item_name": "Graceful top (Fremennik)",
+    "item_name_variant": "Graceful top (Fremennik)#Worn",
+    "item_id": [
+      "35047"
+    ],
+    "equipment_slot": "body",
+    "stab_attack_bonus": 0,
+    "slash_attack_bonus": 0,
+    "crush_attack_bonus": 0,
+    "range_attack_bonus": 0,
+    "magic_attack_bonus": 0,
+    "stab_defence_bonus": 0,
+    "slash_defence_bonus": 0,
+    "crush_defence_bonus": 0,
+    "range_defence_bonus": 0,
+    "magic_defence_bonus": 0,
+    "strength_bonus": 0,
+    "ranged_strength_bonus": 0,
+    "magic_damage_bonus": 0,
+    "prayer_bonus": 0,
+    "weight": -5,
+    "value": 55,
+    "high_alchemy_value": 33,
+    "buy_limit": 0,
+    "is_members_only": true
+  },
+  {
     "item_name": "Bronze plateskirt",
     "item_name_variant": "Bronze plateskirt",
     "item_id": [
@@ -111529,6 +111640,33 @@
     "high_alchemy_value": 0,
     "buy_limit": 0,
     "is_members_only": false
+  },
+  {
+    "item_name": "Graceful legs (Fremennik)",
+    "item_name_variant": "Graceful legs (Fremennik)#Worn",
+    "item_id": [
+      "35050"
+    ],
+    "equipment_slot": "legs",
+    "stab_attack_bonus": 0,
+    "slash_attack_bonus": 0,
+    "crush_attack_bonus": 0,
+    "range_attack_bonus": 0,
+    "magic_attack_bonus": 0,
+    "stab_defence_bonus": 0,
+    "slash_defence_bonus": 0,
+    "crush_defence_bonus": 0,
+    "range_defence_bonus": 0,
+    "magic_defence_bonus": 0,
+    "strength_bonus": 0,
+    "ranged_strength_bonus": 0,
+    "magic_damage_bonus": 0,
+    "prayer_bonus": 0,
+    "weight": -6,
+    "value": 60,
+    "high_alchemy_value": 36,
+    "buy_limit": 0,
+    "is_members_only": true
   },
   {
     "item_name": "Iron 2h sword",
@@ -130292,6 +130430,33 @@
     "is_members_only": true
   },
   {
+    "item_name": "Graceful gloves (Fremennik)",
+    "item_name_variant": "Graceful gloves (Fremennik)#Worn",
+    "item_id": [
+      "35053"
+    ],
+    "equipment_slot": "hands",
+    "stab_attack_bonus": 0,
+    "slash_attack_bonus": 0,
+    "crush_attack_bonus": 0,
+    "range_attack_bonus": 0,
+    "magic_attack_bonus": 0,
+    "stab_defence_bonus": 0,
+    "slash_defence_bonus": 0,
+    "crush_defence_bonus": 0,
+    "range_defence_bonus": 0,
+    "magic_defence_bonus": 0,
+    "strength_bonus": 0,
+    "ranged_strength_bonus": 0,
+    "magic_damage_bonus": 0,
+    "prayer_bonus": 0,
+    "weight": -3,
+    "value": 30,
+    "high_alchemy_value": 18,
+    "buy_limit": 0,
+    "is_members_only": true
+  },
+  {
     "item_name": "Agility cape",
     "item_name_variant": "Agility cape#Trimmed",
     "item_id": [
@@ -140592,6 +140757,33 @@
     "high_alchemy_value": 0,
     "buy_limit": 0,
     "is_members_only": false
+  },
+  {
+    "item_name": "Graceful cape (Fremennik)",
+    "item_name_variant": "Graceful cape (Fremennik)#Worn",
+    "item_id": [
+      "35044"
+    ],
+    "equipment_slot": "cape",
+    "stab_attack_bonus": 0,
+    "slash_attack_bonus": 0,
+    "crush_attack_bonus": 0,
+    "range_attack_bonus": 0,
+    "magic_attack_bonus": 0,
+    "stab_defence_bonus": 0,
+    "slash_defence_bonus": 0,
+    "crush_defence_bonus": 0,
+    "range_defence_bonus": 0,
+    "magic_defence_bonus": 0,
+    "strength_bonus": 0,
+    "ranged_strength_bonus": 0,
+    "magic_damage_bonus": 0,
+    "prayer_bonus": 0,
+    "weight": -4,
+    "value": 40,
+    "high_alchemy_value": 24,
+    "buy_limit": 0,
+    "is_members_only": true
   },
   {
     "item_name": "Amulet of accuracy",

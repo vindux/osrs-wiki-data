@@ -22021,8 +22021,8 @@
     "drops": {
       "regular": [
         {
-          "name": "Lava battlestaff",
-          "rarity": "1/1,000",
+          "name": "Bones",
+          "rarity": "Always",
           "quantity": "1"
         },
         {
@@ -22036,8 +22036,8 @@
           "quantity": "1"
         },
         {
-          "name": "Bones",
-          "rarity": "Always",
+          "name": "Lava battlestaff",
+          "rarity": "1/1,000",
           "quantity": "1"
         },
         {
@@ -22096,6 +22096,11 @@
           "quantity": "18"
         },
         {
+          "name": "Death rune",
+          "rarity": "18/128",
+          "quantity": "7"
+        },
+        {
           "name": "Mind rune",
           "rarity": "2/128",
           "quantity": "18"
@@ -22109,11 +22114,6 @@
           "name": "Blood rune",
           "rarity": "2/128",
           "quantity": "4"
-        },
-        {
-          "name": "Death rune",
-          "rarity": "18/128",
-          "quantity": "7"
         },
         {
           "name": "Coins",
@@ -336974,7 +336974,7 @@
         {
           "name": "Runite ore",
           "rarity": "2/36",
-          "quantity": "3–31 (noted)"
+          "quantity": "1–31 (noted)"
         },
         {
           "name": "Gold ore",
@@ -337118,7 +337118,7 @@
         {
           "name": "Runite ore",
           "rarity": "2/36",
-          "quantity": "3–31 (noted)"
+          "quantity": "1–31 (noted)"
         },
         {
           "name": "Gold ore",
@@ -452831,6 +452831,19 @@
     }
   },
   {
+    "name": "Inert Guardian",
+    "id": [
+      "16662"
+    ],
+    "combat_level": null,
+    "slayer_level": 1,
+    "is_members_only": true,
+    "drops": {
+      "regular": [],
+      "rare_drop_table": []
+    }
+  },
+  {
     "name": "Void Vine",
     "id": [
       "16681"
@@ -452935,12 +452948,37 @@
     }
   },
   {
-    "name": "Inert Guardian",
+    "name": "Animated Sword",
     "id": [
-      "16661",
-      "16662"
+      "16653"
     ],
-    "combat_level": 0,
+    "combat_level": null,
+    "slayer_level": 1,
+    "is_members_only": true,
+    "drops": {
+      "regular": [],
+      "rare_drop_table": []
+    }
+  },
+  {
+    "name": "Animated Sword",
+    "id": [
+      "16653"
+    ],
+    "combat_level": null,
+    "slayer_level": 1,
+    "is_members_only": true,
+    "drops": {
+      "regular": [],
+      "rare_drop_table": []
+    }
+  },
+  {
+    "name": "Animated Sword",
+    "id": [
+      "16653"
+    ],
+    "combat_level": null,
     "slayer_level": 1,
     "is_members_only": true,
     "drops": {
@@ -452995,19 +453033,6 @@
     "combat_level": 5,
     "slayer_level": 1,
     "is_members_only": false,
-    "drops": {
-      "regular": [],
-      "rare_drop_table": []
-    }
-  },
-  {
-    "name": "Demonic rift",
-    "id": [
-      "16651"
-    ],
-    "combat_level": 0,
-    "slayer_level": 1,
-    "is_members_only": true,
     "drops": {
       "regular": [],
       "rare_drop_table": []
@@ -454077,6 +454102,180 @@
           "quantity": "Unknown"
         }
       ],
+      "rare_drop_table": []
+    }
+  },
+  {
+    "name": "Ræun",
+    "id": [
+      "16944"
+    ],
+    "combat_level": 376,
+    "slayer_level": 1,
+    "is_members_only": true,
+    "drops": {
+      "regular": [],
+      "rare_drop_table": []
+    }
+  },
+  {
+    "name": "TankTester",
+    "id": [
+      "16988"
+    ],
+    "combat_level": 126,
+    "slayer_level": 1,
+    "is_members_only": true,
+    "drops": {
+      "regular": [],
+      "rare_drop_table": []
+    }
+  },
+  {
+    "name": "DharokFan",
+    "id": [
+      "16989"
+    ],
+    "combat_level": 126,
+    "slayer_level": 1,
+    "is_members_only": true,
+    "drops": {
+      "regular": [],
+      "rare_drop_table": []
+    }
+  },
+  {
+    "name": "2Fast4U",
+    "id": [
+      "16990"
+    ],
+    "combat_level": 86,
+    "slayer_level": 1,
+    "is_members_only": true,
+    "drops": {
+      "regular": [],
+      "rare_drop_table": []
+    }
+  },
+  {
+    "name": "2Fast4U",
+    "id": [
+      "16992"
+    ],
+    "combat_level": 90,
+    "slayer_level": 1,
+    "is_members_only": true,
+    "drops": {
+      "regular": [],
+      "rare_drop_table": []
+    }
+  },
+  {
+    "name": "2Fast4U",
+    "id": [
+      "16991"
+    ],
+    "combat_level": 89,
+    "slayer_level": 1,
+    "is_members_only": true,
+    "drops": {
+      "regular": [],
+      "rare_drop_table": []
+    }
+  },
+  {
+    "name": "UrSpadeIsMine",
+    "id": [
+      "16993"
+    ],
+    "combat_level": 126,
+    "slayer_level": 1,
+    "is_members_only": true,
+    "drops": {
+      "regular": [],
+      "rare_drop_table": []
+    }
+  },
+  {
+    "name": "Combo Cameron",
+    "id": [
+      "16984"
+    ],
+    "combat_level": 126,
+    "slayer_level": 1,
+    "is_members_only": true,
+    "drops": {
+      "regular": [],
+      "rare_drop_table": []
+    }
+  },
+  {
+    "name": "Skeleton Fremennik",
+    "id": [
+      "16971",
+      "16972",
+      "16973",
+      "16975"
+    ],
+    "combat_level": 76,
+    "slayer_level": 1,
+    "is_members_only": true,
+    "drops": {
+      "regular": [],
+      "rare_drop_table": []
+    }
+  },
+  {
+    "name": "Skeleton Fremennik",
+    "id": [
+      "16974"
+    ],
+    "combat_level": 65,
+    "slayer_level": 1,
+    "is_members_only": true,
+    "drops": {
+      "regular": [],
+      "rare_drop_table": []
+    }
+  },
+  {
+    "name": "Skeleton captain",
+    "id": [
+      "16935"
+    ],
+    "combat_level": 113,
+    "slayer_level": 1,
+    "is_members_only": true,
+    "drops": {
+      "regular": [],
+      "rare_drop_table": []
+    }
+  },
+  {
+    "name": "Skeleton captain",
+    "id": [
+      "16933",
+      "16934",
+      "16936"
+    ],
+    "combat_level": 128,
+    "slayer_level": 1,
+    "is_members_only": true,
+    "drops": {
+      "regular": [],
+      "rare_drop_table": []
+    }
+  },
+  {
+    "name": "Skeleton captain",
+    "id": [
+      "16937"
+    ],
+    "combat_level": 128,
+    "slayer_level": 1,
+    "is_members_only": true,
+    "drops": {
+      "regular": [],
       "rare_drop_table": []
     }
   }
