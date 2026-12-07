@@ -44546,10 +44546,7 @@
   {
     "item_name": "Heat-proof vessel",
     "item_name_variant": "Heat-proof vessel",
-    "item_id": [
-      "21539",
-      "25615"
-    ],
+    "item_id": null,
     "equipment_slot": "weapon",
     "stab_attack_bonus": 0,
     "slash_attack_bonus": 0,
@@ -44568,11 +44565,11 @@
     "weapon_attack_speed": 4,
     "weapon_attack_range": "1",
     "combat_style": "Unarmed",
-    "weight": 4,
-    "value": 1,
+    "weight": 0,
+    "value": 0,
     "high_alchemy_value": 0,
     "buy_limit": 0,
-    "is_members_only": true
+    "is_members_only": false
   },
   {
     "item_name": "Granite hammer",

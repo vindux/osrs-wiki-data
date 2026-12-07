@@ -49194,7 +49194,7 @@
     "slayer_experience": 0,
     "size": 2,
     "examine": "Can you bring yourself to hurt another?",
-    "poison_resistance": 0,
+    "poison_resistance": 100,
     "venom_immune": "unknown",
     "thrall_immune": "unknown",
     "cannon_immune": "unknown",
@@ -75661,6 +75661,57 @@
     "page_name": "Zombie",
     "name": "Zombie",
     "id": [
+      "50"
+    ],
+    "combat_level": 24,
+    "hitpoints": 30,
+    "attack_level": 19,
+    "strength_level": 21,
+    "defence_level": 16,
+    "magic_level": 1,
+    "ranged_level": 1,
+    "attack_bonus": 5,
+    "strength_bonus": 7,
+    "magic_attack_bonus": 0,
+    "magic_damage_bonus": 0,
+    "range_attack_bonus": 0,
+    "range_strength_bonus": 0,
+    "stab_defence_bonus": 9,
+    "slash_defence_bonus": 8,
+    "crush_defence_bonus": 12,
+    "magic_defence_bonus": 10,
+    "elemental_weakness": "Fire",
+    "elemental_weakness_percent": 50,
+    "light_range_defence_bonus": 11,
+    "standard_range_defence_bonus": 11,
+    "heavy_range_defence_bonus": 11,
+    "flat_armour": 0,
+    "attack_speed": 5,
+    "attribute": [
+      "undead"
+    ],
+    "max_hit": [
+      "3"
+    ],
+    "attack_style": [
+      "Slash"
+    ],
+    "experience_bonus": 0,
+    "is_members_only": false,
+    "slayer_level": 1,
+    "slayer_experience": 30,
+    "size": 1,
+    "examine": "The walking dead.",
+    "poison_resistance": 0,
+    "venom_immune": "unknown",
+    "thrall_immune": "Not immune",
+    "cannon_immune": "Not immune",
+    "burn_immune": "unknown"
+  },
+  {
+    "page_name": "Zombie",
+    "name": "Zombie",
+    "id": [
       "58"
     ],
     "combat_level": 24,
@@ -75712,7 +75763,7 @@
     "page_name": "Zombie",
     "name": "Zombie",
     "id": [
-      "50"
+      "53"
     ],
     "combat_level": 24,
     "hitpoints": 30,
@@ -88236,7 +88287,7 @@
     "attack_speed": 10,
     "attribute": [],
     "max_hit": [
-      "148&thinsp;'\"`UNIQ--ref-000000EB-QINU`\"'"
+      "148&thinsp;'\"`UNIQ--ref-000000F7-QINU`\"'"
     ],
     "attack_style": [
       "Typeless Magic",
@@ -88286,7 +88337,7 @@
     "attack_speed": 7,
     "attribute": [],
     "max_hit": [
-      "148&thinsp;'\"`UNIQ--ref-000000EB-QINU`\"'"
+      "148&thinsp;'\"`UNIQ--ref-000000F7-QINU`\"'"
     ],
     "attack_style": [
       "Typeless Magic",
@@ -90415,7 +90466,7 @@
       "15 (melee) 33 (special attack)"
     ],
     "attack_style": [
-      "Slash '\"`UNIQ--ref-0000017D-QINU`\"'"
+      "Slash '\"`UNIQ--ref-000000E4-QINU`\"'"
     ],
     "experience_bonus": 0,
     "is_members_only": true,
@@ -91947,7 +91998,7 @@
       "28 (Ranged)",
       "32 (Melee)",
       "72 (Dragonfire)",
-      "121 (Dragonfire Bomb/Special)"
+      "72 (Dragonfire Bomb/Special)"
     ],
     "attack_style": [
       "Slash",
@@ -92008,7 +92059,7 @@
       "32 (Ranged)",
       "32 (Melee)",
       "80 (Dragonfire)",
-      "121 (Dragonfire Bomb/Special)",
+      "120 (Dragonfire Bomb/Special)",
       "41 (Rapid Fire/Special)"
     ],
     "attack_style": [
@@ -102024,7 +102075,14 @@
     "page_name": "Goblin raider",
     "name": "Goblin raider",
     "id": [
-      "removed"
+      "hist5761",
+      "hist5762",
+      "hist5763",
+      "hist5764",
+      "hist5765",
+      "hist5766",
+      "hist5767",
+      "hist5768"
     ],
     "combat_level": 30,
     "hitpoints": "unknown",
@@ -102059,7 +102117,7 @@
     "is_members_only": true,
     "slayer_level": 1,
     "slayer_experience": 0,
-    "size": "unknown",
+    "size": 1,
     "examine": "unknown",
     "poison_resistance": "unknown",
     "venom_immune": "unknown",
@@ -102071,7 +102129,14 @@
     "page_name": "Goblin raider",
     "name": "Goblin raider",
     "id": [
-      "removed"
+      "hist1120",
+      "hist1121",
+      "hist1122",
+      "hist1123",
+      "hist1124",
+      "hist1125",
+      "hist1126",
+      "hist1127"
     ],
     "combat_level": 50,
     "hitpoints": "unknown",
@@ -102106,7 +102171,7 @@
     "is_members_only": true,
     "slayer_level": 1,
     "slayer_experience": 0,
-    "size": "unknown",
+    "size": 1,
     "examine": "unknown",
     "poison_resistance": "unknown",
     "venom_immune": "unknown",
@@ -102118,7 +102183,14 @@
     "page_name": "Goblin raider",
     "name": "Goblin raider",
     "id": [
-      "removed"
+      "hist6211",
+      "hist6212",
+      "hist6213",
+      "hist6214",
+      "hist6215",
+      "hist6216",
+      "hist6217",
+      "hist6218"
     ],
     "combat_level": 4,
     "hitpoints": "unknown",
@@ -102153,7 +102225,7 @@
     "is_members_only": true,
     "slayer_level": 1,
     "slayer_experience": 0,
-    "size": "unknown",
+    "size": 1,
     "examine": "unknown",
     "poison_resistance": "unknown",
     "venom_immune": "unknown",
@@ -112533,7 +112605,7 @@
     "attack_speed": 5,
     "attribute": [],
     "max_hit": [
-      "30-37 (Melee)'\"`UNIQ--ref-00000091-QINU`\"'",
+      "30-37 (Melee)'\"`UNIQ--ref-0000001C-QINU`\"'",
       "?? (axes)"
     ],
     "attack_style": [
@@ -112584,7 +112656,7 @@
     "attack_speed": 5,
     "attribute": [],
     "max_hit": [
-      "46-61 (Melee)'\"`UNIQ--ref-00000090-QINU`\"'",
+      "46-61 (Melee)'\"`UNIQ--ref-0000001B-QINU`\"'",
       "96 (axes)"
     ],
     "attack_style": [
@@ -112635,7 +112707,7 @@
     "attack_speed": 5,
     "attribute": [],
     "max_hit": [
-      "32-43 (Melee)'\"`UNIQ--ref-0000008F-QINU`\"'",
+      "32-43 (Melee)'\"`UNIQ--ref-0000001A-QINU`\"'",
       "35 (axes)"
     ],
     "attack_style": [
@@ -132696,7 +132768,7 @@
     ],
     "attack_style": [
       "Crush",
-      "'\"`UNIQ--ref-000000E5-QINU`\"' Magic",
+      "'\"`UNIQ--ref-00000122-QINU`\"' Magic",
       "Ranged"
     ],
     "experience_bonus": 67.5,
@@ -148221,7 +148293,7 @@
     "slayer_level": 1,
     "slayer_experience": 0,
     "size": 1,
-    "examine": "'\"`UNIQ--nowiki-00000000-QINU`\"'whispers*The seas are not lackin' kraken.",
+    "examine": "'\"`UNIQ--nowiki-000000C1-QINU`\"'whispers*The seas are not lackin' kraken.",
     "poison_resistance": 0,
     "venom_immune": "unknown",
     "thrall_immune": "unknown",
@@ -148269,7 +148341,7 @@
     "is_members_only": true,
     "slayer_level": 1,
     "slayer_experience": 0,
-    "size": 2,
+    "size": 3,
     "examine": "With a small size comes a greater amount, so watch out.",
     "poison_resistance": 100,
     "venom_immune": "unknown",
@@ -157883,7 +157955,8 @@
     "attack_speed": 5,
     "attribute": [],
     "max_hit": [
-      "20"
+      "20",
+      "25+ (without tortugan shield)"
     ],
     "attack_style": [
       "Crush"
@@ -164745,7 +164818,7 @@
       "36 (Magic)",
       "34 (Ranged)",
       "34 (Melee)",
-      "63 (Explosion)"
+      "67+ (Explosion)"
     ],
     "attack_style": [
       "Magic",
@@ -165885,12 +165958,12 @@
     "defence_level": 175,
     "magic_level": 300,
     "ranged_level": 1,
-    "attack_bonus": "unknown",
-    "strength_bonus": "unknown",
-    "magic_attack_bonus": "unknown",
-    "magic_damage_bonus": "unknown",
-    "range_attack_bonus": "unknown",
-    "range_strength_bonus": "unknown",
+    "attack_bonus": 0,
+    "strength_bonus": 0,
+    "magic_attack_bonus": 0,
+    "magic_damage_bonus": 0,
+    "range_attack_bonus": 0,
+    "range_strength_bonus": 0,
     "stab_defence_bonus": 0,
     "slash_defence_bonus": 0,
     "crush_defence_bonus": 0,
@@ -165901,21 +165974,25 @@
     "standard_range_defence_bonus": 0,
     "heavy_range_defence_bonus": 0,
     "flat_armour": 0,
-    "attack_speed": "unknown",
+    "attack_speed": -1,
     "attribute": [],
-    "max_hit": "unknown",
-    "attack_style": "unknown",
+    "max_hit": [
+      "Does not attack"
+    ],
+    "attack_style": [
+      "Does not attack"
+    ],
     "experience_bonus": 0,
     "is_members_only": true,
     "slayer_level": 1,
     "slayer_experience": 0,
-    "size": "unknown",
+    "size": 1,
     "examine": "An unstable rift.",
     "poison_resistance": "unknown",
     "venom_immune": "unknown",
-    "thrall_immune": "unknown",
+    "thrall_immune": "Not immune",
     "cannon_immune": "unknown",
-    "burn_immune": "unknown"
+    "burn_immune": "Not immune"
   },
   {
     "page_name": "Void Augmenter",
@@ -165946,13 +166023,13 @@
     "standard_range_defence_bonus": 50,
     "heavy_range_defence_bonus": 50,
     "flat_armour": 0,
-    "attack_speed": 4,
+    "attack_speed": -1,
     "attribute": [],
     "max_hit": [
-      "1"
+      "Does not attack"
     ],
     "attack_style": [
-      "Crush"
+      "Does not attack"
     ],
     "experience_bonus": 0,
     "is_members_only": true,
@@ -165962,9 +166039,9 @@
     "examine": "An unstable rift.",
     "poison_resistance": 0,
     "venom_immune": "unknown",
-    "thrall_immune": "unknown",
+    "thrall_immune": "Not immune",
     "cannon_immune": "unknown",
-    "burn_immune": "unknown"
+    "burn_immune": "Not immune"
   },
   {
     "page_name": "Corpse (Xarth)",
@@ -166123,31 +166200,35 @@
     ],
     "combat_level": 138,
     "hitpoints": 44,
-    "attack_level": "unknown",
-    "strength_level": "unknown",
+    "attack_level": 1,
+    "strength_level": 1,
     "defence_level": 175,
     "magic_level": 300,
-    "ranged_level": "unknown",
-    "attack_bonus": "unknown",
-    "strength_bonus": "unknown",
-    "magic_attack_bonus": "unknown",
-    "magic_damage_bonus": "unknown",
-    "range_attack_bonus": "unknown",
-    "range_strength_bonus": "unknown",
+    "ranged_level": 1,
+    "attack_bonus": 0,
+    "strength_bonus": 0,
+    "magic_attack_bonus": 0,
+    "magic_damage_bonus": 0,
+    "range_attack_bonus": 0,
+    "range_strength_bonus": 0,
     "stab_defence_bonus": 50,
     "slash_defence_bonus": 50,
     "crush_defence_bonus": 50,
     "magic_defence_bonus": 0,
     "elemental_weakness": "None",
     "elemental_weakness_percent": 0,
-    "light_range_defence_bonus": "unknown",
-    "standard_range_defence_bonus": "unknown",
-    "heavy_range_defence_bonus": "unknown",
+    "light_range_defence_bonus": 0,
+    "standard_range_defence_bonus": 0,
+    "heavy_range_defence_bonus": 0,
     "flat_armour": 0,
-    "attack_speed": "unknown",
+    "attack_speed": -1,
     "attribute": [],
-    "max_hit": "unknown",
-    "attack_style": "unknown",
+    "max_hit": [
+      "Does not attack"
+    ],
+    "attack_style": [
+      "Does not attack"
+    ],
     "experience_bonus": 0,
     "is_members_only": true,
     "slayer_level": 1,
@@ -166156,9 +166237,9 @@
     "examine": "An unstable rift.",
     "poison_resistance": "unknown",
     "venom_immune": "unknown",
-    "thrall_immune": "unknown",
+    "thrall_immune": "Not immune",
     "cannon_immune": "unknown",
-    "burn_immune": "unknown"
+    "burn_immune": "Not immune"
   },
   {
     "page_name": "Undead binder",
@@ -168504,8 +168585,8 @@
     "attack_speed": 4,
     "attribute": [],
     "max_hit": [
-      "32(melee)",
-      "35(magic)"
+      "23 (Melee)",
+      "35 (Magic)"
     ],
     "attack_style": [
       "Melee",

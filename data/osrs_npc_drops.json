@@ -234509,18 +234509,7 @@
     "slayer_level": 1,
     "is_members_only": true,
     "drops": {
-      "regular": [
-        {
-          "name": "Bones",
-          "rarity": "Always",
-          "quantity": "1"
-        },
-        {
-          "name": "Super energy(1)",
-          "rarity": "Unknown",
-          "quantity": "1"
-        }
-      ],
+      "regular": [],
       "rare_drop_table": []
     }
   },
@@ -234533,18 +234522,7 @@
     "slayer_level": 1,
     "is_members_only": true,
     "drops": {
-      "regular": [
-        {
-          "name": "Bones",
-          "rarity": "Always",
-          "quantity": "1"
-        },
-        {
-          "name": "Super energy(1)",
-          "rarity": "Unknown",
-          "quantity": "1"
-        }
-      ],
+      "regular": [],
       "rare_drop_table": []
     }
   },
@@ -234557,18 +234535,7 @@
     "slayer_level": 1,
     "is_members_only": true,
     "drops": {
-      "regular": [
-        {
-          "name": "Bones",
-          "rarity": "Always",
-          "quantity": "1"
-        },
-        {
-          "name": "Super energy(1)",
-          "rarity": "Unknown",
-          "quantity": "1"
-        }
-      ],
+      "regular": [],
       "rare_drop_table": []
     }
   },
@@ -234581,18 +234548,7 @@
     "slayer_level": 1,
     "is_members_only": true,
     "drops": {
-      "regular": [
-        {
-          "name": "Bones",
-          "rarity": "Always",
-          "quantity": "1"
-        },
-        {
-          "name": "Super energy(1)",
-          "rarity": "Unknown",
-          "quantity": "1"
-        }
-      ],
+      "regular": [],
       "rare_drop_table": []
     }
   },
@@ -234605,18 +234561,7 @@
     "slayer_level": 1,
     "is_members_only": true,
     "drops": {
-      "regular": [
-        {
-          "name": "Bones",
-          "rarity": "Always",
-          "quantity": "1"
-        },
-        {
-          "name": "Super energy(1)",
-          "rarity": "Unknown",
-          "quantity": "1"
-        }
-      ],
+      "regular": [],
       "rare_drop_table": []
     }
   },
@@ -234629,18 +234574,7 @@
     "slayer_level": 1,
     "is_members_only": true,
     "drops": {
-      "regular": [
-        {
-          "name": "Bones",
-          "rarity": "Always",
-          "quantity": "1"
-        },
-        {
-          "name": "Super energy(1)",
-          "rarity": "Unknown",
-          "quantity": "1"
-        }
-      ],
+      "regular": [],
       "rare_drop_table": []
     }
   },
@@ -234653,18 +234587,7 @@
     "slayer_level": 1,
     "is_members_only": true,
     "drops": {
-      "regular": [
-        {
-          "name": "Bones",
-          "rarity": "Always",
-          "quantity": "1"
-        },
-        {
-          "name": "Super energy(1)",
-          "rarity": "Unknown",
-          "quantity": "1"
-        }
-      ],
+      "regular": [],
       "rare_drop_table": []
     }
   },
@@ -234677,18 +234600,7 @@
     "slayer_level": 1,
     "is_members_only": true,
     "drops": {
-      "regular": [
-        {
-          "name": "Bones",
-          "rarity": "Always",
-          "quantity": "1"
-        },
-        {
-          "name": "Super energy(1)",
-          "rarity": "Unknown",
-          "quantity": "1"
-        }
-      ],
+      "regular": [],
       "rare_drop_table": []
     }
   },
@@ -234701,18 +234613,7 @@
     "slayer_level": 1,
     "is_members_only": true,
     "drops": {
-      "regular": [
-        {
-          "name": "Bones",
-          "rarity": "Always",
-          "quantity": "1"
-        },
-        {
-          "name": "Super energy(1)",
-          "rarity": "Unknown",
-          "quantity": "1"
-        }
-      ],
+      "regular": [],
       "rare_drop_table": []
     }
   },
@@ -234725,18 +234626,7 @@
     "slayer_level": 1,
     "is_members_only": true,
     "drops": {
-      "regular": [
-        {
-          "name": "Bones",
-          "rarity": "Always",
-          "quantity": "1"
-        },
-        {
-          "name": "Super energy(1)",
-          "rarity": "Unknown",
-          "quantity": "1"
-        }
-      ],
+      "regular": [],
       "rare_drop_table": []
     }
   },
@@ -234749,18 +234639,7 @@
     "slayer_level": 1,
     "is_members_only": true,
     "drops": {
-      "regular": [
-        {
-          "name": "Bones",
-          "rarity": "Always",
-          "quantity": "1"
-        },
-        {
-          "name": "Super energy(1)",
-          "rarity": "Unknown",
-          "quantity": "1"
-        }
-      ],
+      "regular": [],
       "rare_drop_table": []
     }
   },
@@ -234773,18 +234652,7 @@
     "slayer_level": 1,
     "is_members_only": true,
     "drops": {
-      "regular": [
-        {
-          "name": "Bones",
-          "rarity": "Always",
-          "quantity": "1"
-        },
-        {
-          "name": "Super energy(1)",
-          "rarity": "Unknown",
-          "quantity": "1"
-        }
-      ],
+      "regular": [],
       "rare_drop_table": []
     }
   },
@@ -272441,6 +272309,411 @@
   {
     "name": "Zombie",
     "id": [
+      "50"
+    ],
+    "combat_level": 24,
+    "slayer_level": 1,
+    "is_members_only": false,
+    "drops": {
+      "regular": [
+        {
+          "name": "Bones",
+          "rarity": "Always",
+          "quantity": "1"
+        },
+        {
+          "name": "Bronze med helm",
+          "rarity": "4/128",
+          "quantity": "1"
+        },
+        {
+          "name": "Bronze longsword",
+          "rarity": "1/128",
+          "quantity": "1"
+        },
+        {
+          "name": "Iron axe",
+          "rarity": "1/128",
+          "quantity": "1"
+        },
+        {
+          "name": "Iron arrow",
+          "rarity": "7/128",
+          "quantity": "5"
+        },
+        {
+          "name": "Body rune",
+          "rarity": "5/128",
+          "quantity": "6"
+        },
+        {
+          "name": "Mind rune",
+          "rarity": "5/128",
+          "quantity": "5"
+        },
+        {
+          "name": "Air rune",
+          "rarity": "4/128",
+          "quantity": "13"
+        },
+        {
+          "name": "Iron arrow",
+          "rarity": "4/128",
+          "quantity": "8"
+        },
+        {
+          "name": "Steel arrow",
+          "rarity": "2/128",
+          "quantity": "5"
+        },
+        {
+          "name": "Nature rune",
+          "rarity": "1/128",
+          "quantity": "6"
+        },
+        {
+          "name": "Grimy guam leaf",
+          "rarity": "1/20.5",
+          "quantity": "1"
+        },
+        {
+          "name": "Grimy marrentill",
+          "rarity": "1/27.3",
+          "quantity": "1"
+        },
+        {
+          "name": "Grimy tarromin",
+          "rarity": "1/36.4",
+          "quantity": "1"
+        },
+        {
+          "name": "Grimy harralander",
+          "rarity": "1/46.8",
+          "quantity": "1"
+        },
+        {
+          "name": "Grimy ranarr weed",
+          "rarity": "1/59.6",
+          "quantity": "1"
+        },
+        {
+          "name": "Grimy irit leaf",
+          "rarity": "1/81.9",
+          "quantity": "1"
+        },
+        {
+          "name": "Grimy avantoe",
+          "rarity": "1/109.2",
+          "quantity": "1"
+        },
+        {
+          "name": "Grimy kwuarm",
+          "rarity": "1/131.1",
+          "quantity": "1"
+        },
+        {
+          "name": "Grimy cadantine",
+          "rarity": "1/163.8",
+          "quantity": "1"
+        },
+        {
+          "name": "Grimy lantadyme",
+          "rarity": "1/218.5",
+          "quantity": "1"
+        },
+        {
+          "name": "Grimy dwarf weed",
+          "rarity": "1/218.5",
+          "quantity": "1"
+        },
+        {
+          "name": "Coins",
+          "rarity": "36/128",
+          "quantity": "10"
+        },
+        {
+          "name": "Coins",
+          "rarity": "4/128",
+          "quantity": "4"
+        },
+        {
+          "name": "Coins",
+          "rarity": "3/128",
+          "quantity": "18"
+        },
+        {
+          "name": "Coins",
+          "rarity": "2/128",
+          "quantity": "13"
+        },
+        {
+          "name": "Coins",
+          "rarity": "2/128",
+          "quantity": "28"
+        },
+        {
+          "name": "Fishing bait",
+          "rarity": "37/128",
+          "quantity": "5"
+        },
+        {
+          "name": "Copper ore",
+          "rarity": "2/128",
+          "quantity": "1"
+        },
+        {
+          "name": "Zombie bone#Unpolished",
+          "rarity": "Always",
+          "quantity": "1"
+        },
+        {
+          "name": "Zombie champion scroll",
+          "rarity": "1/5,000",
+          "quantity": "1"
+        },
+        {
+          "name": "Bones",
+          "rarity": "Always",
+          "quantity": "1"
+        },
+        {
+          "name": "Zombie bone#Unpolished",
+          "rarity": "Always",
+          "quantity": "1"
+        },
+        {
+          "name": "Zombie champion scroll",
+          "rarity": "1/5,000",
+          "quantity": "1"
+        },
+        {
+          "name": "Bones",
+          "rarity": "Always",
+          "quantity": "1"
+        },
+        {
+          "name": "Iron mace",
+          "rarity": "3/128",
+          "quantity": "1"
+        },
+        {
+          "name": "Iron dagger",
+          "rarity": "2/128",
+          "quantity": "1"
+        },
+        {
+          "name": "Bronze kiteshield",
+          "rarity": "1/128",
+          "quantity": "1"
+        },
+        {
+          "name": "Mithril arrow",
+          "rarity": "3/128",
+          "quantity": "1"
+        },
+        {
+          "name": "Body rune",
+          "rarity": "2/128",
+          "quantity": "3"
+        },
+        {
+          "name": "Air rune",
+          "rarity": "3/128",
+          "quantity": "3"
+        },
+        {
+          "name": "Chaos rune",
+          "rarity": "1/128",
+          "quantity": "4"
+        },
+        {
+          "name": "Cosmic rune",
+          "rarity": "1/128",
+          "quantity": "2"
+        },
+        {
+          "name": "Fire rune",
+          "rarity": "1/128",
+          "quantity": "7"
+        },
+        {
+          "name": "Grimy guam leaf",
+          "rarity": "1/17.1",
+          "quantity": "1"
+        },
+        {
+          "name": "Grimy marrentill",
+          "rarity": "1/22.8",
+          "quantity": "1"
+        },
+        {
+          "name": "Grimy tarromin",
+          "rarity": "1/30.3",
+          "quantity": "1"
+        },
+        {
+          "name": "Grimy harralander",
+          "rarity": "1/39",
+          "quantity": "1"
+        },
+        {
+          "name": "Grimy ranarr weed",
+          "rarity": "1/49.6",
+          "quantity": "1"
+        },
+        {
+          "name": "Grimy irit leaf",
+          "rarity": "1/68.3",
+          "quantity": "1"
+        },
+        {
+          "name": "Grimy avantoe",
+          "rarity": "1/91",
+          "quantity": "1"
+        },
+        {
+          "name": "Grimy kwuarm",
+          "rarity": "1/109.2",
+          "quantity": "1"
+        },
+        {
+          "name": "Grimy cadantine",
+          "rarity": "1/136.5",
+          "quantity": "1"
+        },
+        {
+          "name": "Grimy lantadyme",
+          "rarity": "1/182",
+          "quantity": "1"
+        },
+        {
+          "name": "Grimy dwarf weed",
+          "rarity": "1/182",
+          "quantity": "1"
+        },
+        {
+          "name": "Coins",
+          "rarity": "40/128",
+          "quantity": "10"
+        },
+        {
+          "name": "Coins",
+          "rarity": "21/128",
+          "quantity": "18"
+        },
+        {
+          "name": "Coins",
+          "rarity": "8/128",
+          "quantity": "26"
+        },
+        {
+          "name": "Coins",
+          "rarity": "6/128",
+          "quantity": "35"
+        },
+        {
+          "name": "Coins",
+          "rarity": "2/128",
+          "quantity": "1"
+        },
+        {
+          "name": "Fishing bait",
+          "rarity": "26/128",
+          "quantity": "7"
+        },
+        {
+          "name": "Tinderbox",
+          "rarity": "2/128",
+          "quantity": "1"
+        },
+        {
+          "name": "Eye of newt",
+          "rarity": "1/128",
+          "quantity": "1"
+        },
+        {
+          "name": "Tin ore",
+          "rarity": "1/128",
+          "quantity": "1"
+        },
+        {
+          "name": "Zombie bone#Unpolished",
+          "rarity": "Always",
+          "quantity": "1"
+        },
+        {
+          "name": "Zombie champion scroll",
+          "rarity": "1/5,000",
+          "quantity": "1"
+        }
+      ],
+      "rare_drop_table": [
+        {
+          "name": "Uncut sapphire",
+          "rarity": "1/512",
+          "quantity": "1"
+        },
+        {
+          "name": "Uncut emerald",
+          "rarity": "1/1,024",
+          "quantity": "1"
+        },
+        {
+          "name": "Uncut ruby",
+          "rarity": "1/2,048",
+          "quantity": "1"
+        },
+        {
+          "name": "Chaos talisman",
+          "rarity": "1/5,461.33",
+          "quantity": "1"
+        },
+        {
+          "name": "Nature talisman",
+          "rarity": "1/5,461.33",
+          "quantity": "1"
+        },
+        {
+          "name": "Uncut diamond",
+          "rarity": "1/8,192",
+          "quantity": "1"
+        },
+        {
+          "name": "Rune javelin",
+          "rarity": "1/16,384",
+          "quantity": "5"
+        },
+        {
+          "name": "Loop half of key",
+          "rarity": "1/16,384",
+          "quantity": "1"
+        },
+        {
+          "name": "Tooth half of key",
+          "rarity": "1/16,384",
+          "quantity": "1"
+        },
+        {
+          "name": "Rune spear",
+          "rarity": "1/262,144",
+          "quantity": "1"
+        },
+        {
+          "name": "Shield left half",
+          "rarity": "1/524,288",
+          "quantity": "1"
+        },
+        {
+          "name": "Dragon spear",
+          "rarity": "1/699,050.67",
+          "quantity": "1"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Zombie",
+    "id": [
       "58"
     ],
     "combat_level": 24,
@@ -272846,7 +273119,7 @@
   {
     "name": "Zombie",
     "id": [
-      "50"
+      "53"
     ],
     "combat_level": 24,
     "slayer_level": 1,
@@ -336446,7 +336719,14 @@
   {
     "name": "Goblin raider",
     "id": [
-      "removed"
+      "hist5761",
+      "hist5762",
+      "hist5763",
+      "hist5764",
+      "hist5765",
+      "hist5766",
+      "hist5767",
+      "hist5768"
     ],
     "combat_level": 30,
     "slayer_level": 1,
@@ -336459,7 +336739,14 @@
   {
     "name": "Goblin raider",
     "id": [
-      "removed"
+      "hist1120",
+      "hist1121",
+      "hist1122",
+      "hist1123",
+      "hist1124",
+      "hist1125",
+      "hist1126",
+      "hist1127"
     ],
     "combat_level": 50,
     "slayer_level": 1,
@@ -336472,7 +336759,14 @@
   {
     "name": "Goblin raider",
     "id": [
-      "removed"
+      "hist6211",
+      "hist6212",
+      "hist6213",
+      "hist6214",
+      "hist6215",
+      "hist6216",
+      "hist6217",
+      "hist6218"
     ],
     "combat_level": 4,
     "slayer_level": 1,

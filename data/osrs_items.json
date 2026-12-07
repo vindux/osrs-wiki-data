@@ -8472,7 +8472,7 @@
     "value": 20,
     "high_alchemy_value": 12,
     "buy_limit": 125,
-    "examine": "For catching insects...",
+    "examine": "For catching insects....",
     "is_members_only": true
   },
   {
@@ -61789,7 +61789,7 @@
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
-    "examine": "This bone belongs in a museum!",
+    "examine": "This belongs in a museum!",
     "is_members_only": true
   },
   {
@@ -100290,9 +100290,21 @@
   },
   {
     "item_name": "Heat-proof vessel",
-    "item_name_variant": "Heat-proof vessel",
+    "item_name_variant": "Heat-proof vessel#Item",
     "item_id": [
-      "21539",
+      "21539"
+    ],
+    "weight": 4,
+    "value": 1,
+    "high_alchemy_value": 0,
+    "buy_limit": 0,
+    "examine": "Prevents the water from evaporating!",
+    "is_members_only": true
+  },
+  {
+    "item_name": "Heat-proof vessel",
+    "item_name_variant": "Heat-proof vessel#Interface",
+    "item_id": [
       "25615"
     ],
     "weight": 4,
@@ -139046,8 +139058,8 @@
     "is_members_only": true
   },
   {
-    "item_name": "Crab meat (unobtainable item)",
-    "item_name_variant": "Crab meat (unobtainable item)",
+    "item_name": "Giant crab meat (unobtainable item)",
+    "item_name_variant": "Giant crab meat (unobtainable item)",
     "item_id": [
       "7519"
     ],
@@ -198689,7 +198701,7 @@
     "item_name": "Paper (Rocking Out)",
     "item_name_variant": "Paper (Rocking Out)",
     "item_id": [
-      "31399"
+      "31339"
     ],
     "weight": 0.005,
     "value": 0,
@@ -212805,8 +212817,8 @@
     "is_members_only": true
   },
   {
-    "item_name": "Tome of Experience (The Blood Moon Rises)",
-    "item_name_variant": "Tome of Experience (The Blood Moon Rises)",
+    "item_name": "Tome of experience (The Blood Moon Rises)",
+    "item_name_variant": "Tome of experience (The Blood Moon Rises)",
     "item_id": [
       "33715"
     ],
@@ -213791,7 +213803,7 @@
     "value": 30,
     "high_alchemy_value": 0,
     "buy_limit": 0,
-    "examine": "It could be filled with something.",
+    "examine": "This could be filled with something.",
     "is_members_only": true
   },
   {
@@ -218367,7 +218379,7 @@
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
-    "examine": "Pocket sized.",
+    "examine": "So loud for something so small.",
     "is_members_only": true
   },
   {
@@ -218380,7 +218392,7 @@
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
-    "examine": "Pocket sized.",
+    "examine": "So loud for something so small.",
     "is_members_only": true
   },
   {
@@ -218393,7 +218405,7 @@
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
-    "examine": "Pocket sized.",
+    "examine": "So loud for something so small.",
     "is_members_only": true
   },
   {
@@ -218478,13 +218490,13 @@
     "item_name": "Spaniel puppy",
     "item_name_variant": "Spaniel puppy#Brown",
     "item_id": [
-      "34566"
+      "34565"
     ],
     "weight": 0.75,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
-    "examine": "The folds on its face are adorable.",
+    "examine": "A joy to behold.",
     "is_members_only": true
   },
   {
@@ -218497,7 +218509,7 @@
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
-    "examine": "The folds on its face are adorable.",
+    "examine": "A joy to behold.",
     "is_members_only": true
   },
   {
@@ -218510,7 +218522,7 @@
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
-    "examine": "The folds on its face are adorable.",
+    "examine": "A joy to behold.",
     "is_members_only": true
   },
   {
@@ -218874,7 +218886,7 @@
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
-    "examine": "Pocket sized.",
+    "examine": "Portable.",
     "is_members_only": true
   },
   {
@@ -218887,7 +218899,7 @@
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
-    "examine": "Pocket sized.",
+    "examine": "Portable.",
     "is_members_only": true
   },
   {
@@ -218900,7 +218912,7 @@
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
-    "examine": "Pocket sized.",
+    "examine": "Portable.",
     "is_members_only": true
   },
   {
@@ -219186,7 +219198,7 @@
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
-    "examine": "Small but mighty.",
+    "examine": "They have a royal air to them.",
     "is_members_only": true
   },
   {
@@ -219199,7 +219211,7 @@
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
-    "examine": "Small but mighty.",
+    "examine": "They have a royal air to them.",
     "is_members_only": true
   },
   {
@@ -219212,7 +219224,7 @@
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
-    "examine": "Small but mighty.",
+    "examine": "They have a royal air to them.",
     "is_members_only": true
   },
   {
@@ -219342,7 +219354,7 @@
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
-    "examine": "Small but mighty.",
+    "examine": "Independent, but likes to be included.",
     "is_members_only": true
   },
   {
@@ -219355,7 +219367,7 @@
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
-    "examine": "Small but mighty.",
+    "examine": "Independent, but likes to be included.",
     "is_members_only": true
   },
   {
@@ -219368,7 +219380,7 @@
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
-    "examine": "Small but mighty.",
+    "examine": "Independent, but likes to be included.",
     "is_members_only": true
   },
   {
@@ -219381,7 +219393,7 @@
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
-    "examine": "Small but mighty.",
+    "examine": "Slightly less, but still portable.",
     "is_members_only": true
   },
   {
@@ -219394,7 +219406,7 @@
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
-    "examine": "Small but mighty.",
+    "examine": "Slightly less, but still portable.",
     "is_members_only": true
   },
   {
@@ -219407,7 +219419,7 @@
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
-    "examine": "Small but mighty.",
+    "examine": "Slightly less, but still portable.",
     "is_members_only": true
   },
   {
@@ -219498,7 +219510,7 @@
     "value": 575,
     "high_alchemy_value": 345,
     "buy_limit": 11000,
-    "examine": "Bolts chiseled from powerful crystals.",
+    "examine": "Bolts chiselled from powerful crystals.",
     "is_members_only": true
   },
   {
@@ -219908,7 +219920,7 @@
     "item_id": [
       "35069"
     ],
-    "weight": 0.002,
+    "weight": 0,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -220548,7 +220560,7 @@
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
-    "examine": "A Prayer to Brassica Prime that humbly requests that your crops will grow faster.",
+    "examine": "A prayer to Brassica Prime that humbly requests that your crops will grow faster.",
     "is_members_only": true
   },
   {
@@ -220574,7 +220586,7 @@
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
-    "examine": "A Starch's final form.",
+    "examine": "Starch's final form.",
     "is_members_only": true
   },
   {
@@ -220854,7 +220866,7 @@
     "item_name": "Giant bat wing in vinegar",
     "item_name_variant": "Giant bat wing in vinegar",
     "item_id": [
-      "7825"
+      "7828"
     ],
     "weight": 1.36,
     "value": 0,
@@ -221569,7 +221581,7 @@
     "item_name": "Cave goblin skull in vinegar",
     "item_name_variant": "Cave goblin skull in vinegar",
     "item_id": [
-      "7905"
+      "7906"
     ],
     "weight": 1.36,
     "value": 0,
@@ -221712,7 +221724,7 @@
     "item_name": "Goat ribs",
     "item_name_variant": "Goat ribs#Unpolished",
     "item_id": [
-      "34502"
+      "35002"
     ],
     "weight": 0.003,
     "value": 1,
@@ -221738,7 +221750,7 @@
     "item_name": "Hill giant bone",
     "item_name_variant": "Hill giant bone#Unpolished",
     "item_id": [
-      "34504"
+      "35004"
     ],
     "weight": 0.003,
     "value": 1,
@@ -221764,7 +221776,7 @@
     "item_name": "Infernal mage bone",
     "item_name_variant": "Infernal mage bone#Unpolished",
     "item_id": [
-      "34506"
+      "35006"
     ],
     "weight": 0.003,
     "value": 1,
@@ -221790,7 +221802,7 @@
     "item_name": "Lizardman bone",
     "item_name_variant": "Lizardman bone#Unpolished",
     "item_id": [
-      "34508"
+      "35008"
     ],
     "weight": 0.003,
     "value": 1,
@@ -221816,7 +221828,7 @@
     "item_name": "Lynx bone",
     "item_name_variant": "Lynx bone#Unpolished",
     "item_id": [
-      "34510"
+      "35010"
     ],
     "weight": 0.003,
     "value": 1,
@@ -221842,7 +221854,7 @@
     "item_name": "Minotaur bone",
     "item_name_variant": "Minotaur bone#Unpolished",
     "item_id": [
-      "34512"
+      "35012"
     ],
     "weight": 0.003,
     "value": 1,
@@ -221868,7 +221880,7 @@
     "item_name": "Ork skull",
     "item_name_variant": "Ork skull#Unpolished",
     "item_id": [
-      "34514"
+      "35014"
     ],
     "weight": 0.003,
     "value": 1,
@@ -221894,7 +221906,7 @@
     "item_name": "Sorebones bone",
     "item_name_variant": "Sorebones bone#Unpolished",
     "item_id": [
-      "34516"
+      "35016"
     ],
     "weight": 0.003,
     "value": 1,
@@ -221920,7 +221932,7 @@
     "item_name": "Tortoise bone",
     "item_name_variant": "Tortoise bone#Unpolished",
     "item_id": [
-      "34518"
+      "35018"
     ],
     "weight": 0.003,
     "value": 1,
@@ -221946,7 +221958,7 @@
     "item_name": "Turoth leg",
     "item_name_variant": "Turoth leg#Unpolished",
     "item_id": [
-      "34520"
+      "35020"
     ],
     "weight": 0.003,
     "value": 1,
@@ -221972,7 +221984,7 @@
     "item_name": "Ugthanki ribs",
     "item_name_variant": "Ugthanki ribs#Unpolished",
     "item_id": [
-      "34522"
+      "35022"
     ],
     "weight": 0.003,
     "value": 1,
@@ -221998,7 +222010,7 @@
     "item_name": "Wallasalki bone",
     "item_name_variant": "Wallasalki bone#Unpolished",
     "item_id": [
-      "34524"
+      "35024"
     ],
     "weight": 0.003,
     "value": 1,
@@ -222468,7 +222480,7 @@
     "item_id": [
       "35065"
     ],
-    "weight": 0.6,
+    "weight": 0,
     "value": 100,
     "high_alchemy_value": 60,
     "buy_limit": 0,
