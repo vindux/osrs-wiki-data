@@ -31904,7 +31904,7 @@
     "attack_speed": 4,
     "attribute": [],
     "max_hit": [
-      "115% of targeted player's max hit'\"`UNIQ--ref-00000030-QINU`\"'"
+      "115% of targeted player's max hit'\"`UNIQ--ref-00000005-QINU`\"'"
     ],
     "attack_style": [
       "Slash"
@@ -32551,7 +32551,8 @@
     "attack_speed": 4,
     "attribute": [],
     "max_hit": [
-      "5"
+      "2 (Melee)",
+      "5 (Magic)"
     ],
     "attack_style": [
       "Crush",
@@ -88287,7 +88288,7 @@
     "attack_speed": 10,
     "attribute": [],
     "max_hit": [
-      "148&thinsp;'\"`UNIQ--ref-000000F7-QINU`\"'"
+      "148&thinsp;'\"`UNIQ--ref-000001DA-QINU`\"'"
     ],
     "attack_style": [
       "Typeless Magic",
@@ -88337,7 +88338,7 @@
     "attack_speed": 7,
     "attribute": [],
     "max_hit": [
-      "148&thinsp;'\"`UNIQ--ref-000000F7-QINU`\"'"
+      "148&thinsp;'\"`UNIQ--ref-000001DA-QINU`\"'"
     ],
     "attack_style": [
       "Typeless Magic",
@@ -112605,7 +112606,7 @@
     "attack_speed": 5,
     "attribute": [],
     "max_hit": [
-      "30-37 (Melee)'\"`UNIQ--ref-0000001C-QINU`\"'",
+      "30-37 (Melee)'\"`UNIQ--ref-000000F4-QINU`\"'",
       "?? (axes)"
     ],
     "attack_style": [
@@ -112656,7 +112657,7 @@
     "attack_speed": 5,
     "attribute": [],
     "max_hit": [
-      "46-61 (Melee)'\"`UNIQ--ref-0000001B-QINU`\"'",
+      "46-61 (Melee)'\"`UNIQ--ref-000000F3-QINU`\"'",
       "96 (axes)"
     ],
     "attack_style": [
@@ -112707,7 +112708,7 @@
     "attack_speed": 5,
     "attribute": [],
     "max_hit": [
-      "32-43 (Melee)'\"`UNIQ--ref-0000001A-QINU`\"'",
+      "32-43 (Melee)'\"`UNIQ--ref-000000F2-QINU`\"'",
       "35 (axes)"
     ],
     "attack_style": [
@@ -132768,7 +132769,7 @@
     ],
     "attack_style": [
       "Crush",
-      "'\"`UNIQ--ref-00000122-QINU`\"' Magic",
+      "'\"`UNIQ--ref-00000005-QINU`\"' Magic",
       "Ranged"
     ],
     "experience_bonus": 67.5,
@@ -148293,7 +148294,7 @@
     "slayer_level": 1,
     "slayer_experience": 0,
     "size": 1,
-    "examine": "'\"`UNIQ--nowiki-000000C1-QINU`\"'whispers*The seas are not lackin' kraken.",
+    "examine": "'\"`UNIQ--nowiki-0000005C-QINU`\"'whispers*The seas are not lackin' kraken.",
     "poison_resistance": 0,
     "venom_immune": "unknown",
     "thrall_immune": "unknown",
@@ -162570,10 +162571,10 @@
     "attack_speed": 5,
     "attribute": [],
     "max_hit": [
-      "11"
+      "19"
     ],
     "attack_style": [
-      "Crush"
+      "Ranged"
     ],
     "experience_bonus": 0,
     "is_members_only": true,
@@ -162619,10 +162620,10 @@
     "attack_speed": 5,
     "attribute": [],
     "max_hit": [
-      "11"
+      "19"
     ],
     "attack_style": [
-      "Crush"
+      "Ranged"
     ],
     "experience_bonus": 0,
     "is_members_only": true,
@@ -162717,10 +162718,10 @@
     "attack_speed": 5,
     "attribute": [],
     "max_hit": [
-      "11"
+      "19"
     ],
     "attack_style": [
-      "Crush"
+      "Ranged"
     ],
     "experience_bonus": 0,
     "is_members_only": true,
@@ -162766,10 +162767,10 @@
     "attack_speed": 5,
     "attribute": [],
     "max_hit": [
-      "11"
+      "19"
     ],
     "attack_style": [
-      "Crush"
+      "Ranged"
     ],
     "experience_bonus": 0,
     "is_members_only": true,
@@ -162815,10 +162816,10 @@
     "attack_speed": 5,
     "attribute": [],
     "max_hit": [
-      "11"
+      "19"
     ],
     "attack_style": [
-      "Crush"
+      "Ranged"
     ],
     "experience_bonus": 0,
     "is_members_only": true,
@@ -164132,7 +164133,8 @@
     "attack_speed": 4,
     "attribute": [],
     "max_hit": [
-      "5"
+      "2 (Melee)",
+      "5 (Magic)"
     ],
     "attack_style": [
       "Crush",
@@ -165874,8 +165876,8 @@
     "slash_defence_bonus": 20,
     "crush_defence_bonus": -20,
     "magic_defence_bonus": -20,
-    "elemental_weakness": "None",
-    "elemental_weakness_percent": 0,
+    "elemental_weakness": "earth",
+    "elemental_weakness_percent": 100,
     "light_range_defence_bonus": 0,
     "standard_range_defence_bonus": 20,
     "heavy_range_defence_bonus": -20,

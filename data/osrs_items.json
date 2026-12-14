@@ -115245,7 +115245,7 @@
     "item_id": [
       "3869"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115258,7 +115258,7 @@
     "item_id": [
       "3883"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115271,7 +115271,7 @@
     "item_id": [
       "3887"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115284,7 +115284,7 @@
     "item_id": [
       "7096"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115297,7 +115297,7 @@
     "item_id": [
       "3876"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115310,7 +115310,7 @@
     "item_id": [
       "25708"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115323,7 +115323,7 @@
     "item_id": [
       "3885"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115336,7 +115336,7 @@
     "item_id": [
       "3873"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115349,7 +115349,7 @@
     "item_id": [
       "7102"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115362,7 +115362,7 @@
     "item_id": [
       "7101"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115375,7 +115375,7 @@
     "item_id": [
       "3879"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115388,7 +115388,7 @@
     "item_id": [
       "7097"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115401,7 +115401,7 @@
     "item_id": [
       "3890"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115414,7 +115414,7 @@
     "item_id": [
       "3889"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115427,7 +115427,7 @@
     "item_id": [
       "7100"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115440,7 +115440,7 @@
     "item_id": [
       "3884"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115453,7 +115453,7 @@
     "item_id": [
       "3878"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115466,7 +115466,7 @@
     "item_id": [
       "3880"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115479,7 +115479,7 @@
     "item_id": [
       "3874"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115492,7 +115492,7 @@
     "item_id": [
       "3875"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115505,7 +115505,7 @@
     "item_id": [
       "7099"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115518,7 +115518,7 @@
     "item_id": [
       "3877"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115531,7 +115531,7 @@
     "item_id": [
       "3886"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115544,7 +115544,7 @@
     "item_id": [
       "3888"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115557,7 +115557,7 @@
     "item_id": [
       "3881"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115570,7 +115570,7 @@
     "item_id": [
       "7105"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115583,7 +115583,7 @@
     "item_id": [
       "7107"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115596,7 +115596,7 @@
     "item_id": [
       "7106"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115609,7 +115609,7 @@
     "item_id": [
       "3882"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115622,7 +115622,7 @@
     "item_id": [
       "7104"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115635,7 +115635,7 @@
     "item_id": [
       "7103"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115648,7 +115648,7 @@
     "item_id": [
       "3872"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115661,7 +115661,7 @@
     "item_id": [
       "3891"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115674,7 +115674,7 @@
     "item_id": [
       "3892"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115687,7 +115687,7 @@
     "item_id": [
       "3871"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115700,7 +115700,7 @@
     "item_id": [
       "3870"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
@@ -115713,7 +115713,7 @@
     "item_id": [
       "7098"
     ],
-    "weight": 2,
+    "weight": 0.002,
     "value": 1,
     "high_alchemy_value": 0,
     "buy_limit": 0,
