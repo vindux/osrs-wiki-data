@@ -222598,8 +222598,8 @@
       "35029"
     ],
     "weight": 0.5,
-    "value": 500,
-    "high_alchemy_value": 0,
+    "value": 170000,
+    "high_alchemy_value": 102000,
     "buy_limit": 0,
     "examine": "A fabric that can be used to change the design of your sails.",
     "is_members_only": true
@@ -222611,8 +222611,8 @@
       "35027"
     ],
     "weight": 0.1,
-    "value": 500,
-    "high_alchemy_value": 0,
+    "value": 50000,
+    "high_alchemy_value": 30000,
     "buy_limit": 0,
     "examine": "An ornament kit which can be used to redesign a piece of graceful clothing.",
     "is_members_only": true
@@ -222823,6 +222823,188 @@
     "high_alchemy_value": 24,
     "buy_limit": 0,
     "examine": "For your graceful and toasty feet.",
+    "is_members_only": true
+  },
+  {
+    "item_name": "Helper (RuneScape 2 Beta)",
+    "item_name_variant": "Helper (RuneScape 2 Beta)#Dig Site",
+    "item_id": [
+      "hist"
+    ],
+    "weight": 0,
+    "value": 0,
+    "high_alchemy_value": 0,
+    "buy_limit": 0,
+    "examine": "A valuable read for any budding archaeologists!",
+    "is_members_only": true
+  },
+  {
+    "item_name": "Helper (RuneScape 2 Beta)",
+    "item_name_variant": "Helper (RuneScape 2 Beta)#Underground Pass",
+    "item_id": [
+      "hist"
+    ],
+    "weight": 0,
+    "value": 0,
+    "high_alchemy_value": 0,
+    "buy_limit": 0,
+    "examine": "Click on me for options...",
+    "is_members_only": true
+  },
+  {
+    "item_name": "Magic dust",
+    "item_name_variant": "Magic dust",
+    "item_id": [
+      "35081"
+    ],
+    "weight": 0.19,
+    "value": 1,
+    "high_alchemy_value": 0,
+    "buy_limit": 0,
+    "examine": "Dust imbued with an evil yet Christmassy magic.",
+    "is_members_only": false
+  },
+  {
+    "item_name": "Yellow christmas present",
+    "item_name_variant": "Yellow christmas present",
+    "item_id": [
+      "35078"
+    ],
+    "weight": 0.001,
+    "value": 1,
+    "high_alchemy_value": 0,
+    "buy_limit": 0,
+    "examine": "A present. Looks like it can be delivered somewhere.",
+    "is_members_only": true
+  },
+  {
+    "item_name": "Festive chocchip crunchies",
+    "item_name_variant": "Festive chocchip crunchies",
+    "item_id": [
+      "35082"
+    ],
+    "weight": 0.25,
+    "value": 1,
+    "high_alchemy_value": 0,
+    "buy_limit": 0,
+    "examine": "Some chocchip crunchies decorated with christmas icing.",
+    "is_members_only": false
+  },
+  {
+    "item_name": "Wrapping paper",
+    "item_name_variant": "Wrapping paper#Used",
+    "item_id": [
+      "35090"
+    ],
+    "weight": 2.267,
+    "value": 30,
+    "high_alchemy_value": 0,
+    "buy_limit": 0,
+    "examine": "A tube of wrapping paper, ready to bonk unsuspecting foes.",
+    "is_members_only": false
+  },
+  {
+    "item_name": "Wrapping paper",
+    "item_name_variant": "Wrapping paper#Green and red",
+    "item_id": [
+      "35088"
+    ],
+    "weight": 2.267,
+    "value": 30,
+    "high_alchemy_value": 0,
+    "buy_limit": 0,
+    "examine": "A tube of wrapping paper, ready to bonk unsuspecting foes.",
+    "is_members_only": false
+  },
+  {
+    "item_name": "Wrapping paper",
+    "item_name_variant": "Wrapping paper#Green",
+    "item_id": [
+      "35086"
+    ],
+    "weight": 2.267,
+    "value": 30,
+    "high_alchemy_value": 0,
+    "buy_limit": 0,
+    "examine": "A tube of wrapping paper, ready to bonk unsuspecting foes.",
+    "is_members_only": false
+  },
+  {
+    "item_name": "Wrapping paper",
+    "item_name_variant": "Wrapping paper#Red",
+    "item_id": [
+      "35084"
+    ],
+    "weight": 2.267,
+    "value": 30,
+    "high_alchemy_value": 0,
+    "buy_limit": 0,
+    "examine": "A tube of wrapping paper, ready to bonk unsuspecting foes.",
+    "is_members_only": false
+  },
+  {
+    "item_name": "Pyjama top",
+    "item_name_variant": "Pyjama top",
+    "item_id": [
+      "35092"
+    ],
+    "weight": 2.267,
+    "value": 30,
+    "high_alchemy_value": 0,
+    "buy_limit": 0,
+    "examine": "A cosy pyjama top.",
+    "is_members_only": false
+  },
+  {
+    "item_name": "Pyjama bottoms",
+    "item_name_variant": "Pyjama bottoms",
+    "item_id": [
+      "35094"
+    ],
+    "weight": 2.267,
+    "value": 30,
+    "high_alchemy_value": 0,
+    "buy_limit": 0,
+    "examine": "Some cosy pyjama bottoms.",
+    "is_members_only": false
+  },
+  {
+    "item_name": "Red christmas present",
+    "item_name_variant": "Red christmas present",
+    "item_id": [
+      "35077"
+    ],
+    "weight": 0.001,
+    "value": 1,
+    "high_alchemy_value": 0,
+    "buy_limit": 0,
+    "examine": "A present. Looks like it can be delivered somewhere.",
+    "is_members_only": true
+  },
+  {
+    "item_name": "Blue christmas present",
+    "item_name_variant": "Blue christmas present",
+    "item_id": [
+      "35079"
+    ],
+    "weight": 0.001,
+    "value": 1,
+    "high_alchemy_value": 0,
+    "buy_limit": 0,
+    "examine": "A present. Looks like it can be delivered somewhere.",
+    "is_members_only": true
+  },
+  {
+    "item_name": "Letter from santa",
+    "item_name_variant": "Letter from santa",
+    "item_id": [
+      "35080"
+    ],
+    "weight": 0.01,
+    "value": 1,
+    "high_alchemy_value": 0,
+    "buy_limit": 0,
+    "examine": "A letter from Santa.",
     "is_members_only": true
   }
 ]

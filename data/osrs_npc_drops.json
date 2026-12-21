@@ -168,11 +168,6 @@
           "quantity": "1"
         },
         {
-          "name": "Brimstone key",
-          "rarity": "1/60",
-          "quantity": "1"
-        },
-        {
           "name": "Clue scroll (elite)",
           "rarity": "1/350",
           "quantity": "1"
@@ -196398,12 +196393,12 @@
         },
         {
           "name": "Coins",
-          "rarity": "32/128",
+          "rarity": "44/128",
           "quantity": "5"
         },
         {
           "name": "Coins",
-          "rarity": "19/128",
+          "rarity": "26/128",
           "quantity": "15"
         },
         {
@@ -196477,12 +196472,12 @@
         },
         {
           "name": "Coins",
-          "rarity": "32/128",
+          "rarity": "44/128",
           "quantity": "5"
         },
         {
           "name": "Coins",
-          "rarity": "19/128",
+          "rarity": "26/128",
           "quantity": "15"
         },
         {

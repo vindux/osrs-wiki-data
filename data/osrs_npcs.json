@@ -31122,7 +31122,7 @@
     "slayer_level": 39,
     "slayer_experience": 52,
     "size": 1,
-    "examine": "A strange mole-like being.<br/>'''When on the wall''': That white dot looks like an eye!",
+    "examine": "A strange mole-like being.",
     "poison_resistance": 0,
     "venom_immune": "unknown",
     "thrall_immune": "unknown",
@@ -73061,7 +73061,7 @@
     "slayer_level": 85,
     "slayer_experience": 50,
     "size": 2,
-    "examine": "'\"`UNIQ--nowiki-000000F0-QINU`\"'\n*Provides vital gases to support a Sire in stasis.\n*Noxious gases are being exchanged.\n*It appears to be dying.\n*The vent is silent.",
+    "examine": "'\"`UNIQ--nowiki-00000070-QINU`\"'\n*Provides vital gases to support a Sire in stasis.\n*Noxious gases are being exchanged.\n*It appears to be dying.\n*The vent is silent.",
     "poison_resistance": 100,
     "venom_immune": "unknown",
     "thrall_immune": "Not immune",
@@ -81301,7 +81301,7 @@
     "attack_style": [
       "Crush"
     ],
-    "experience_bonus": 60,
+    "experience_bonus": 75,
     "is_members_only": true,
     "slayer_level": 1,
     "slayer_experience": 0,
@@ -88288,7 +88288,7 @@
     "attack_speed": 10,
     "attribute": [],
     "max_hit": [
-      "148&thinsp;'\"`UNIQ--ref-000001DA-QINU`\"'"
+      "148&thinsp;'\"`UNIQ--ref-00000093-QINU`\"'"
     ],
     "attack_style": [
       "Typeless Magic",
@@ -88338,7 +88338,7 @@
     "attack_speed": 7,
     "attribute": [],
     "max_hit": [
-      "148&thinsp;'\"`UNIQ--ref-000001DA-QINU`\"'"
+      "148&thinsp;'\"`UNIQ--ref-00000093-QINU`\"'"
     ],
     "attack_style": [
       "Typeless Magic",
@@ -90467,7 +90467,7 @@
       "15 (melee) 33 (special attack)"
     ],
     "attack_style": [
-      "Slash '\"`UNIQ--ref-000000E4-QINU`\"'"
+      "Slash '\"`UNIQ--ref-000000F7-QINU`\"'"
     ],
     "experience_bonus": 0,
     "is_members_only": true,
@@ -112606,7 +112606,7 @@
     "attack_speed": 5,
     "attribute": [],
     "max_hit": [
-      "30-37 (Melee)'\"`UNIQ--ref-000000F4-QINU`\"'",
+      "30-37 (Melee)'\"`UNIQ--ref-00000047-QINU`\"'",
       "?? (axes)"
     ],
     "attack_style": [
@@ -112657,7 +112657,7 @@
     "attack_speed": 5,
     "attribute": [],
     "max_hit": [
-      "46-61 (Melee)'\"`UNIQ--ref-000000F3-QINU`\"'",
+      "46-61 (Melee)'\"`UNIQ--ref-00000046-QINU`\"'",
       "96 (axes)"
     ],
     "attack_style": [
@@ -112708,7 +112708,7 @@
     "attack_speed": 5,
     "attribute": [],
     "max_hit": [
-      "32-43 (Melee)'\"`UNIQ--ref-000000F2-QINU`\"'",
+      "32-43 (Melee)'\"`UNIQ--ref-00000045-QINU`\"'",
       "35 (axes)"
     ],
     "attack_style": [
@@ -132769,7 +132769,7 @@
     ],
     "attack_style": [
       "Crush",
-      "'\"`UNIQ--ref-00000005-QINU`\"' Magic",
+      "'\"`UNIQ--ref-00000046-QINU`\"' Magic",
       "Ranged"
     ],
     "experience_bonus": 67.5,
@@ -148294,7 +148294,7 @@
     "slayer_level": 1,
     "slayer_experience": 0,
     "size": 1,
-    "examine": "'\"`UNIQ--nowiki-0000005C-QINU`\"'whispers*The seas are not lackin' kraken.",
+    "examine": "'\"`UNIQ--nowiki-0000006B-QINU`\"'whispers*The seas are not lackin' kraken.",
     "poison_resistance": 0,
     "venom_immune": "unknown",
     "thrall_immune": "unknown",
@@ -162918,7 +162918,7 @@
       "Ranged",
       "Magic"
     ],
-    "experience_bonus": 0,
+    "experience_bonus": 42.5,
     "is_members_only": true,
     "slayer_level": 1,
     "slayer_experience": 0,
@@ -164827,7 +164827,7 @@
       "Ranged",
       "Melee (Slash)"
     ],
-    "experience_bonus": 180,
+    "experience_bonus": 172.5,
     "is_members_only": true,
     "slayer_level": 1,
     "slayer_experience": 0,
@@ -166058,12 +166058,12 @@
     "defence_level": 100,
     "magic_level": 100,
     "ranged_level": 1,
-    "attack_bonus": "unknown",
-    "strength_bonus": "unknown",
-    "magic_attack_bonus": "unknown",
-    "magic_damage_bonus": "unknown",
-    "range_attack_bonus": "unknown",
-    "range_strength_bonus": "unknown",
+    "attack_bonus": 0,
+    "strength_bonus": 0,
+    "magic_attack_bonus": 0,
+    "magic_damage_bonus": 0,
+    "range_attack_bonus": 0,
+    "range_strength_bonus": 0,
     "stab_defence_bonus": 100,
     "slash_defence_bonus": 100,
     "crush_defence_bonus": 100,
@@ -166107,12 +166107,12 @@
     "defence_level": 100,
     "magic_level": 100,
     "ranged_level": 1,
-    "attack_bonus": "unknown",
-    "strength_bonus": "unknown",
-    "magic_attack_bonus": "unknown",
-    "magic_damage_bonus": "unknown",
-    "range_attack_bonus": "unknown",
-    "range_strength_bonus": "unknown",
+    "attack_bonus": 0,
+    "strength_bonus": 0,
+    "magic_attack_bonus": 0,
+    "magic_damage_bonus": 0,
+    "range_attack_bonus": 0,
+    "range_strength_bonus": 0,
     "stab_defence_bonus": -20,
     "slash_defence_bonus": -20,
     "crush_defence_bonus": -20,
@@ -167756,7 +167756,7 @@
       "7"
     ],
     "attack_style": [
-      "Magic"
+      "Magical melee"
     ],
     "experience_bonus": 0,
     "is_members_only": true,
